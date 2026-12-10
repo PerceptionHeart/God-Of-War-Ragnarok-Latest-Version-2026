@@ -1,7 +1,7 @@
 # God Of War Ragnarok
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://rweuiyfl.com/God-Of-War-Ragnarok-Latest-Version-2026)
-> #### Archive password: `2026`
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lcdxuygt.com/God-Of-War-Ragnarok-Latest-Version-2026)
+> #### Archive Раsswоrd: `2026`
 
 
 God Of War Ragnarok is a versatile Windows software utility engineered to boost everyday productivity, streamline digital workflows, and simplify complex tasks.
